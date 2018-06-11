@@ -36,7 +36,9 @@ Here are methods which are used by the API boilerplate. Note that the stub for m
 * **getValidationMessages()** - Returns an array of custom validation messages, if you wish to define them. Standard laravel validation rule naming applies.
 
 ## seeder (make:seeder)
-Although not modified for use specifically for an API project, there are some conveniences added. Every seed will have a $faker class property which can be used readily. The definition of base seeder is in your application's database/BaseSeeder.php file - and you can change this as necessary (for instance, specify a default locale to use for Faker).
+Although not modified for use specifically for an API project, there are some conveniences added. Every seed will have a $faker class property which can be used readily.
+
+The definition of base seeder is in your application's database/BaseSeeder.php file - and you can change this as necessary (for instance, specify a default locale to use for Faker).
 
 Each stub will contain 3 functions. If you are not using any, you can remove them;
 
