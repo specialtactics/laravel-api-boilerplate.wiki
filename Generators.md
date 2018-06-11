@@ -23,7 +23,7 @@ Here are properties which are used by the API boilerplate;
 * **$primaryKey** - This should be an auto-incrementing ID
 * **$uuidKey** - This should be a UUID, unique for every instance of the model
 * **$immutableAttributes** - These are attributes to explicitly not allow to be updated using the API
-* **$localWith** - Acts like a $with, however only in circumstances where this model is retrieved through the API controllers. It will not act like a with when this model is used elsewhere internally within the codebase (for example, services). This is very useful if you don't want the performance issues of eager loading throughout the internals of your applications, but do want certain relations always loaded when your API consumers are requesting this resource.
+* **$localWith** - Acts like a $with for eager loading, however only in circumstances where this model is retrieved through the API controllers. It will not act like a $with when this model is used elsewhere internally within the codebase (for example, services). This is very useful if you don't want the performance issues of eager loading throughout the internals of your applications, but do want certain relations always loaded when your API consumers are requesting this resource.
 * **$transformer** - If you wish to define a custom transformer to use for this model, specify it here. This will take precedence over the default transformer. If you are not doing this, you can remove this property.
 
 ### Methods
