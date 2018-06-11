@@ -29,8 +29,17 @@ Here are properties which are used by the API boilerplate;
 ### Methods
 Here are methods which are used by the API boilerplate. Note that the stub for model does not include all of them, because generally some are infrequently necessary - but you can add them as required.
 
-* **getValidationRules()** - Returns an array of validation rules to be used for validating instances of this model, when it is being created through the API. Additionally, a subset of these rules will automatically be used for any relevant fields that are being updated through an API call.
+* **getValidationRules()** - Returns an array of validation rules to be used for validating instances of this model, when it is being created through the API. Additionally, a subset of these rules will automatically be used for any relevant fields that are being updated through an API call
 
-* **getValidationRulesUpdating()** - Returns an array of validation rules to be used for updating a model. In most cases, these will be the same as when creating a model - but sometimes you may need to tweak some rules. By default, this returns the output of getValidationRules().
+* **getValidationRulesUpdating()** - Returns an array of validation rules to be used for updating a model. In most cases, these will be the same as when creating a model - but sometimes you may need to tweak some rules. By default, this returns the output of getValidationRules()
 
 * **getValidationMessages()** - Returns an array of custom validation messages, if you wish to define them. Standard laravel validation rule naming applies.
+
+## seeder (make:seeder)
+Although not modified for use specifically for an API project, there are some conveniences added. Every seed will have a $faker class property which can be used readily. The definition of base seeder is in your application's database/BaseSeeder.php file - and you can change this as necessary (for instance, specify a default locale to use for Faker).
+
+Each stub will contain 3 functions. If you are not using any, you can remove them;
+
+* **runFake()** - Runs only in when App environment is not production
+* **runProduction()** - Runs only when App environment is production
+* **runAlways()** - Runs always, regardless of environment
