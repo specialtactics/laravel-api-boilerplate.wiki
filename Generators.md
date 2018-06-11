@@ -29,9 +29,9 @@ Here are properties which are used by the API boilerplate;
 ### Methods
 Here are methods which are used by the API boilerplate. Note that the stub for model does not include all of them, because generally some are infrequently necessary - but you can add them as required.
 
-* **getValidationRules()** - Returns an array of validation rules to be used for validating instances of this model, when it is being created through the API. Additionally, a subset of these rules will automatically be used for any relevant fields that are being updated through an API call
+* **getValidationRules()** - Returns an array of validation rules to be used for validating instances of this model, when it is being created through the API. Additionally, a subset of these rules will automatically be used for any relevant fields that are being updated through an API call.
 
-* **getValidationRulesUpdating()** - Returns an array of validation rules to be used for updating a model. In most cases, these will be the same as when creating a model - but sometimes you may need to tweak some rules. By default, this returns the output of getValidationRules()
+* **getValidationRulesUpdating()** - Returns an array of validation rules to be used for updating a model. In most cases, these will be the same as when creating a model - but sometimes you may need to tweak some rules. By default, this returns the output of getValidationRules().
 
 * **getValidationMessages()** - Returns an array of custom validation messages, if you wish to define them. Standard laravel validation rule naming applies.
 
