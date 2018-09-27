@@ -7,3 +7,4 @@
 * [Transformation](https://github.com/specialtactics/l5-api-boilerplate/wiki/Transformation)
 * [Child Rest Controllers](https://github.com/specialtactics/l5-api-boilerplate/wiki/Transformation)
 * [Advanced Design Patterns](https://github.com/specialtactics/l5-api-boilerplate/wiki/Transformation)
+* [Miscellaneous Features](https://github.com/specialtactics/l5-api-boilerplate/wiki/Misc-Features)
