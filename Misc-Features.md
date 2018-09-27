@@ -1,2 +1,2 @@
-# Eloquent's findOrFail() returning 404 on model not found
+# Eloquent's findOrFail() returns 404 on model not found
 Eloquent's findOrFail() functions will result in an http 500 response if the model is not found. Through the RestfulModel class of the boilerplate, it's eloquent builder extends the findOrFail function to catch that exception and re-throw it as an NotFoundHttpException, leading to a more correct http 404 response.
