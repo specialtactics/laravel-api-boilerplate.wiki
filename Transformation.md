@@ -35,6 +35,14 @@ You can specify a transformer to be used for a specific resource in it's model's
 ### Specify on controller
 You can specify a transformer to be used for a specific controller (ie. endpoint), in the controller's **$transformer** attribute. This will transform all responses coming out of this controller (regardless of whatever models it spits out) using this transformer.
 
+### Example
+
+If you wanted to add a custom transformer to the User model;
+
+```php
+   public static $transformer = UserTransformer::class;
+```
+
 ## Transformation Hierarchy
 You may be wondering which transformers take precedence. Consider this hierarchy;
 
