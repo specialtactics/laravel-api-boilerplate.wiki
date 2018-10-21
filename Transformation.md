@@ -33,7 +33,7 @@ More often than not you will not need to override the default transformer. In th
 You can specify a transformer to be used for a specific resource in it's model's class in the **$transformer** attribute. This model will then always use this transformer - no matter which controller is responsible for the request.
 
 ### Specify on controller
-You can specify a transformer to be used for a specific controller (ie. endpoint), in the controller's **$transformer** attribute. This will transform all responses coming out of this transformer (regardless of whatever models it spits out) using this transformer.
+You can specify a transformer to be used for a specific controller (ie. endpoint), in the controller's **$transformer** attribute. This will transform all responses coming out of this controller (regardless of whatever models it spits out) using this transformer.
 
 ## Transformation Hierarchy
 You may be wondering which transformers take precedence. Consider this hierarchy;
