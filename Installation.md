@@ -3,7 +3,7 @@ You should install this boilerplate just as though you were installing a new lar
 # CORS
 You have two options in terms of how to deal with CORS. You should choose one, depending on what you prefer.
 
-## ADD CORS headers to your web-server config
+## Add CORS headers to your web-server config
 You can add the CORS header configuration to your apache/nginx config for this project. There are example apache and nginx vhost/site files in this project's docs directory which demonstrate how to do this.
 
 ## Add the CORS package for laravel
