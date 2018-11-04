@@ -1,6 +1,7 @@
 # Table of Contents
 
 * [Home](https://github.com/specialtactics/l5-api-boilerplate/wiki)
+* [Installation](https://github.com/specialtactics/l5-api-boilerplate/Installation)
 * [Getting Started](https://github.com/specialtactics/l5-api-boilerplate/wiki/Getting-Started)
 * [Generators](https://github.com/specialtactics/l5-api-boilerplate/wiki/Generators)
 * [Validation](https://github.com/specialtactics/l5-api-boilerplate/wiki/Validation)
