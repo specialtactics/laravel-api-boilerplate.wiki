@@ -15,14 +15,13 @@ openssl rsa -in jwt.key -pubout -outform PEM -out jwt.key.pub
 3. Change your config/jwt.php file to switch the algorithm used, and specify the location of the keys. For example:
 
 ```bash
-        'public' => env('JWT_PUBLIC_KEY', 'file://' . resource_path('keys/jwt.pub')),
+  'public' => env('JWT_PUBLIC_KEY', 'file://' . resource_path('keys/jwt.pub')),
 
-        'private' => env('JWT_PRIVATE_KEY', 'file://' . resource_path('keys/jwt')),
+  'private' => env('JWT_PRIVATE_KEY', 'file://' . resource_path('keys/jwt')),
+
 ....
 
-    'algo' => env('JWT_ALGO', 'RS512'),
-
-.....
+  'algo' => env('JWT_ALGO', 'RS512'),
 ```
 
 Make sure your .env file does not contain these variables so as to use the defaults you specify in the config.
