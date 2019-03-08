@@ -1,5 +1,5 @@
 # JWT - Stronger Encryption
-JWT with the default algorithm using a "weak key" opens itself up to brute-force attack vectors. In theory, the randomly generated key should be strong enough (maybe sure its 64+ characters, as there was a change to the generator in the JWT package recently), however it is recommended that you take the encryption up a level, because it is relatively easy to do so.
+JWT with the default algorithm, if using a "weak key" opens itself up to brute-force attack vectors. In theory, the randomly generated key should be strong enough (maybe sure its 64+ characters, as there was a change to the generator in the JWT package recently), however it is recommended that you take the encryption up a level, because it is relatively easy to do so.
 
 In order to accomplish this, we will switch to the RS512 algorithm and use a public/private key pair to handle signature signing. If you are interested in doing this, please follow these steps;
 
