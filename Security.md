@@ -25,3 +25,5 @@ openssl rsa -in jwt.key -pubout -outform PEM -out jwt.key.pub
 ```
 
 Make sure your .env file does not contain these variables so as to use the defaults you specify in the config.
+
+After making these changes, any new keys generated will be using this stronger cryptography, and any old keys will no longer be validated by your app.
