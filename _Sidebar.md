@@ -10,3 +10,4 @@
 * [Advanced Design Patterns](https://github.com/specialtactics/l5-api-boilerplate/wiki/Transformation)
 * [Miscellaneous Features](https://github.com/specialtactics/l5-api-boilerplate/wiki/Misc-Features)
 * [Security](https://github.com/specialtactics/l5-api-boilerplate/wiki/Security)
+* [Future Plans](https://github.com/specialtactics/l5-api-boilerplate/wiki/Future-Plans)
