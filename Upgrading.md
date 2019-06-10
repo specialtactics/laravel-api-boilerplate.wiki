@@ -1,6 +1,8 @@
 # From Version 0 to Version 1
 ## Additions
 
+ * Improvements to the **make:api-resource** command - in particular, with regards to example routes.
+
 ## Backwards incompatible changes
 ### Helpers
 Helpers are no longer in the global namespace, have been moved to L5Api\Helpers
