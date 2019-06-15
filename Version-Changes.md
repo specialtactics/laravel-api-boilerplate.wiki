@@ -10,7 +10,8 @@
 
 ## Backwards incompatible changes
 ### Helpers
-Helpers are no longer in the global namespace, have been moved to L5Api\Helpers
+ * Helpers are no longer in the global namespace, have been moved to L5Api\Helpers
+ * APIBoilerPlate::formatKeyCaseAccordingToReponseFormat has been renamed slightly to formatCaseAccordingToResponseFormat, a deprecated wrapper will exist for some time to help with this.
 
 ### Model properties, non static
  * Two model properties were changed to non-static to better reflect how existing similar Laravel model properties work;
