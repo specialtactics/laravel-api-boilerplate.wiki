@@ -2,6 +2,7 @@
  * Various improvements
  * Low hanging fruit
  * More functionality
+ * Especially PUT implementation
  * Tackle getAll stuff
  ** Add filtering
  ** Add sorting
