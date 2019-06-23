@@ -38,3 +38,23 @@ The view permission on a given resource has been changed from requiring **own** 
         'view'      => 'view', // Previously 'own'
         ....
 ```
+
+ * Before function moved to boilerplate base from, from l5-api
+
+This is a simple moving of functionality, designed to make it more clear and transparent that this logic exists. All you need to do for backwards compability, is add the following function to your **BasePolicy.php** class.
+
+```php
+    /**
+     * Process 'global' authorisation rules
+     *
+     * @param $user
+     * @param $ability
+     * @return bool
+     */
+    public function before(User $user, $ability)
+    {
+        if ($user->isAdmin()) {
+            return true;
+        }
+    }
+```
