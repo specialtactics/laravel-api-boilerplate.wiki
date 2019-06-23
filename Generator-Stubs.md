@@ -1,9 +1,15 @@
 # Generators
 Some generators were changed in this boilerplate, to facilitate the API functionality that has been added.
 
+In most cases, the easiest thing to do is just to run the **make:api-resource** generator - which calls multiple generators, automatically orchestrating the creating of multiple types of infrastructure.
+
+```bash
+./artisan make:api-resource Book
+```
+
 Here is a list of modified generators, and what has been added;
 
-## controller.plain (make:controller)
+## controller.plain (make:api-resource, make:controller)
 
 This has been re-written to extend the BaseController (or BaseChildController) in the App namespace, and has two things defined by default
 
@@ -13,7 +19,7 @@ This has been re-written to extend the BaseController (or BaseChildController) i
 
 If you wish to override any of the restful route functions, then you can do so in your controller or in the base controller in your App\Http\Controllers namespace. Have a look at the restful controller implementations to get started.
 
-## model (make:model)
+## model (make:api-resource, make:model)
 
 The restful model is a key component of the API boilerplate. A model directly represents a given resource type in the system. Let's take a look at the things you should be aware of;
 
@@ -35,7 +41,7 @@ Here are methods which are used by the API boilerplate. Note that the stub for m
 
 * **getValidationMessages()** - Returns an array of custom validation messages, if you wish to define them. Standard laravel validation rule naming applies.
 
-## seeder (make:seeder)
+## seeder (make:api-resource, make:seeder)
 Although not modified for use specifically for an API project, there are some conveniences added. Every seed will have a $faker class property which can be used readily.
 
 The definition of base seeder is in your application's database/BaseSeeder.php file - and you can change this as necessary (for instance, specify a default locale to use for Faker).
