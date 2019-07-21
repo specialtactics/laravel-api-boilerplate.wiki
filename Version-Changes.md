@@ -3,7 +3,7 @@
 
  * Improvements to the **make:api-resource** command - in particular, with regards to example routes.
  * PUT implementation for Restful and RestfulChild controllers
- ** Currently PUT assumes you will pass the UUID of the object in the URL, as is implied in the RFC
+   * Currently PUT assumes you will pass the UUID of the object in the URL, as is implied in the RFC
 
 ## Improvements
  * RestfulService has been streamlined and improved for the functionality it provides.
