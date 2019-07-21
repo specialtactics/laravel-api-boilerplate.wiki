@@ -59,3 +59,13 @@ This is a simple moving of functionality, designed to make it more clear and tra
         }
     }
 ```
+
+ * Change the JSON formatter in the config/api.php file of your laravel application. This is to facilitate the metadata key casing improvements mentioned earlier.
+
+```php
+    'formats' => [
+
+        'json' => Specialtactics\L5Api\Http\Response\Format\Json::class,
+
+    ],
+```
