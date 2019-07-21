@@ -11,11 +11,11 @@
 
 # Version 2
  * Tackle getAll stuff
- ** Add filtering
- ** Add sorting
- ** Make pagination more configurable (ie. specify perPage in the controller for a route)
- *** Suggestion is to make it a static on the controller
- ** Add optional relation includes
+   * Add filtering
+   * Add sorting
+   * Make pagination more configurable (ie. specify perPage in the controller for a route)
+     * Suggestion is to make it a static on the controller
+   * Add optional relation includes
 
 # Version 3
  * Authentication rework
