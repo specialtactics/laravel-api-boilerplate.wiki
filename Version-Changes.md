@@ -7,6 +7,7 @@
 
 ## Improvements
  * RestfulService has been streamlined and improved for the functionality it provides.
+ * Formatting of the meta array's key case to be consistent with API key case (for pagination endpoints for example)
 
 ## Backwards incompatible changes
 ### Helpers
