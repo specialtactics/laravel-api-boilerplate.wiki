@@ -3,7 +3,7 @@
 * [Home](https://github.com/specialtactics/l5-api-boilerplate/wiki)
 * [Installation](https://github.com/specialtactics/l5-api-boilerplate/wiki/Installation)
 * [Getting Started](https://github.com/specialtactics/l5-api-boilerplate/wiki/Getting-Started)
-* [Generators](https://github.com/specialtactics/l5-api-boilerplate/wiki/Generators)
+* [Generators](https://github.com/specialtactics/l5-api-boilerplate/wiki/Generator-Stubs)
 * [Validation](https://github.com/specialtactics/l5-api-boilerplate/wiki/Validation)
 * [Transformation](https://github.com/specialtactics/l5-api-boilerplate/wiki/Transformation)
 * [Child Rest Controllers](https://github.com/specialtactics/l5-api-boilerplate/wiki/Transformation)
