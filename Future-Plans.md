@@ -6,7 +6,10 @@
  * Especially PUT implementation
  * Add extensive automated testing
 
-# Version 1.x
+# Version 1.1
+ * Add user registration to boilerplate base code
+
+# Version 1.2
  * Add HMAC authentication
 
 # Version 2
