@@ -48,10 +48,8 @@ PostgreSQL is recommended due to several features which make it better for API d
  * It is recommended that you rename "**your_project**" to the name of your project, inside:
    * docker-compose.yml
    * .env
- * Inside of your .env
-   * Set `NGINX_VIRTUAL_HOST` to the domain you wish to use (should be the same as your API_DOMAIN for example)
- * Inside `/env/docker/nginx/sites/laravel.conf`, set the `server_name` to the domain you wish to use
- * Add to your hosts file something like `127.0.0.1 domain` where "domain" is the domain you want to use (locally) - the same as specified in the above steps
+
+You should be able to access the project through `http://localhost`
 
 ## Misc
  * You can add ports to the PostgreSQL container if you wanted to access the DB from your computer
