@@ -38,3 +38,24 @@ Add and install the following package once you are set up:
  * https://github.com/barryvdh/laravel-cors
 
 It will handle CORS for you.
+
+# Docker Setup
+
+The docker configuration which comes with this project is quite simple, and should be straightforward to set up; it is based on laradock. If you are running anything on port 80 locally, you will want to stop that first. Make sure you have copied the .env.example to .env
+
+PostgreSQL is recommended due to several features which make it better for API development, such as a native binary-backed UUID type and native JSON type, but you can swap it out for a MySQL or other DB container if you wish.
+
+ * It is recommended that you rename "**your_project**" to the name of your project, inside:
+   * docker-compose.yml
+   * .env
+ * Inside of your .env
+   * Set `NGINX_VIRTUAL_HOST` to the domain you wish to use (should be the same as your API_DOMAIN for example)
+ * Inside `/env/docker/nginx/sites/laravel.conf`, set the `server_name` to the domain you wish to use
+ * Add to your hosts file something like `127.0.0.1 domain` where "domain" is the domain you want to use (locally) - the same as specified in the above steps
+
+## Misc
+ * You can add ports to the PostgreSQL container if you wanted to access the DB from your computer
+   ```
+      ports:
+        - ${POSTGRES_PORT}:5432
+   ```
