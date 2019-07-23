@@ -1,3 +1,24 @@
+# Docker Setup
+
+This project comes with a default minimalist docker setup based on laradock. It is entirely optional, but you will find it beneficial to use it. If you do not already have it, install the latest version of docker and docker-compose - for detailed instructions, please go to https://docs.docker.com/install/
+
+If you are running anything on port 80 locally, you will want to stop that first. Make sure you have copied the .env.example to .env
+
+PostgreSQL is recommended due to several features which make it better for API development, such as a native binary-backed UUID type and native JSON type, but you can swap it out for a MySQL or other DB container if you wish.
+
+ * It is recommended that you rename "**your_project**" to the name of your project, inside:
+   * docker-compose.yml
+   * .env
+
+Get everything going by using the command `docker-compose up`, and you should be able to access the project through `http://localhost`. You can access the workspace using the script `./env/workspace.sh` - which just SSHes into the workspace container. Inside that, you can run all the composer, artisan and any other commands for the project.
+
+## Misc
+ * You can add ports to the PostgreSQL container if you wanted to access the DB from your computer
+   ```
+      ports:
+        - ${POSTGRES_PORT}:5432
+   ```
+
 # Setting Up
 You can (and should) set this up in exactly the same way as laravel. The minimal installation steps for local development are outlined below, and you should consult the Laravel documentation for comprehensive Laravel configuration options.
 
@@ -38,22 +59,3 @@ Add and install the following package once you are set up:
  * https://github.com/barryvdh/laravel-cors
 
 It will handle CORS for you.
-
-# Docker Setup
-
-The docker configuration which comes with this project is quite simple, and should be straightforward to set up; it is based on laradock. If you are running anything on port 80 locally, you will want to stop that first. Make sure you have copied the .env.example to .env
-
-PostgreSQL is recommended due to several features which make it better for API development, such as a native binary-backed UUID type and native JSON type, but you can swap it out for a MySQL or other DB container if you wish.
-
- * It is recommended that you rename "**your_project**" to the name of your project, inside:
-   * docker-compose.yml
-   * .env
-
-You should be able to access the project through `http://localhost`
-
-## Misc
- * You can add ports to the PostgreSQL container if you wanted to access the DB from your computer
-   ```
-      ports:
-        - ${POSTGRES_PORT}:5432
-   ```
