@@ -11,4 +11,4 @@
 * [Miscellaneous Features](https://github.com/specialtactics/l5-api-boilerplate/wiki/Misc-Features)
 * [Security](https://github.com/specialtactics/l5-api-boilerplate/wiki/Security)
 * [Upgrading](https://github.com/specialtactics/l5-api-boilerplate/wiki/Version-Changes)
-* [Future Plans](https://github.com/specialtactics/l5-api-boilerplate/wiki/Future-Plans)
+* [Future Plans](https://github.com/specialtactics/l5-api-boilerplate/wiki/Roadmap)
