@@ -8,6 +8,7 @@
 
 # Version 1.1
  * Add user registration to boilerplate base code
+ * Add PUT implementation to Child Restful Controller
 
 # Version 1.2
  * Add HMAC authentication
