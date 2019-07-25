@@ -13,7 +13,7 @@
 # Version 1.2
  * Add HMAC authentication
 
-# Version 2
+# Version 1.3 / 2
  * Tackle getAll stuff
    * Add filtering
    * Add sorting
@@ -21,7 +21,7 @@
      * Suggestion is to make it a static on the controller
    * Add optional relation includes
 
-# Version 3
+# Version 2/3
  * Authentication rework
  * Add passport and/or https://auth0.com/docs/getting-started/overview
 
