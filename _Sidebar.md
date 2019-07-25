@@ -10,5 +10,5 @@
 * [Advanced Design Patterns](https://github.com/specialtactics/l5-api-boilerplate/wiki/Advanced-Design-Patterns)
 * [Miscellaneous Features](https://github.com/specialtactics/l5-api-boilerplate/wiki/Misc-Features)
 * [Security](https://github.com/specialtactics/l5-api-boilerplate/wiki/Security)
-* [Upgrading](https://github.com/specialtactics/l5-api-boilerplate/wiki/Version-Changes)
+* [Upgrading](https://github.com/specialtactics/l5-api-boilerplate/wiki/Upgrading)
 * [Roadmap](https://github.com/specialtactics/l5-api-boilerplate/wiki/Roadmap)
