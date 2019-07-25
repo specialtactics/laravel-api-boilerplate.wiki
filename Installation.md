@@ -38,6 +38,7 @@ PostgreSQL is recommended due to several features which make it better for API d
  * It is recommended that you rename "**your_project**" to the name of your project, inside:
    * docker-compose.yml
    * .env
+ * You can change the cache driver (in the .env) to **redis** if you wish.
 
 Get everything going by using the command `docker-compose up`, and you should be able to access the project through `http://localhost`. You can access the workspace using the script `./env/workspace.sh` - which just SSHes into the workspace container. Inside that, you can run all the composer, artisan and any other commands for the project.
 
