@@ -2,24 +2,26 @@
 ## Additions
 
  * Improvements to the **make:api-resource** command - in particular, with regards to example routes.
- * PUT implementation for Restful and RestfulChild controllers
+ * PUT implementation for Restful controller
    * Currently PUT assumes you will pass the UUID of the object in the URL, as is implied in the RFC
 
 ## Improvements
  * RestfulService has been streamlined and improved for the functionality it provides.
  * Formatting of the meta array's key case to be consistent with API key case (for pagination endpoints for example)
 
-## Backwards incompatible changes
+## Backwards incompatible improvements/features
+In most cases there are wrappers created to make sure these changes won't break any existing functionality, but you should very much update accordingly anyway because anything deprecated will be removed in future versions.
+
 ### Helpers
  * Almost all helpers are no longer in the global namespace, have been moved to L5Api\Helpers
    * Old functions are still kept for backwards compatibility
  * APIBoilerPlate::formatKeyCaseAccordingToReponseFormat has been renamed slightly to formatCaseAccordingToResponseFormat
    * A deprecated wrapper will exist for some time to help with this.
 
-### Model properties, non static
- * Two model properties were changed to non-static to better reflect how existing similar Laravel model properties work;
-   * The model static property $localWith has been changed to a non-static
-   * The model static property $transformer has been changed to non-static 
+### Model property $localWith split
+The $localWith property was split into $itemWith and $collectionWith - to allow specifying a different set of relations to return with a GET / collection endpoint.
+
+By default $collectionWith is null, and thus $itemWith will be used in all situations - however if $collectionWith is defined as an array of relations, then it will be used for getting a collection of a resource.
 
 ### Policy Changes
  * There is a new policy ability called **viewAll** which is checked for the **getAll** endpoint, which is used for the GET / (collection) requests. With this addition, it is important that this ability be added to the policies you have. The easiest way to deal with this change is just to add this function to your BasePolicy - which mimics previous functionality.
