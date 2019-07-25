@@ -5,11 +5,9 @@ You can (and should) set this up in exactly the same way as laravel. The minimal
 
 Note that this boilerplate does not support Lumen.
 
-When setting up the project for the first time, please execute the following commands:
+Assuming composer is already installed, when setting up the project for the first time, please execute the following commands:
 
 ```bash
-composer install
-composer run post-root-package-install
 php artisan key:generate
 php artisan jwt:secret
 php artisan ide-helper:generate
