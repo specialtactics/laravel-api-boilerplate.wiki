@@ -26,10 +26,10 @@ The restful model is a key component of the API boilerplate. A model directly re
 ### Properties
 Here are properties which are used by the API boilerplate;
 
-* **$primaryKey** - This should be an auto-incrementing ID
-* **$uuidKey** - This should be a UUID, unique for every instance of the model
+* **$primaryKey** - This should be a UUID, unique for every instance of the model
 * **$immutableAttributes** - These are attributes to explicitly not allow to be updated using the API
-* **$localWith** - Acts like a $with for eager loading, however only in circumstances where this model is retrieved through the API controllers. It will not act like a $with when this model is used elsewhere internally within the codebase (for example, in services). This is very useful if you don't want the performance issues of eager loading throughout the internals of your application, but do want certain relations always loaded when your API consumers are requesting this resource.
+* **$itemWith** - Acts like a $with for eager loading, however only in circumstances where this model is retrieved through the API controllers. It will not act like a $with when this model is used elsewhere internally within the codebase (for example, in services). This is very useful if you don't want the performance issues of eager loading throughout the internals of your application, but do want certain relations always loaded when your API consumers are requesting this resource.
+* **$collectionWith** - Like itemWith, but only for getAll (GET /) requests. Useful if you want to load less relations on a get all collection endpoint, for performance reasons. By default this is null, which causes **$itemWith** to be used for getAll(). 
 * **$transformer** - If you wish to define a custom transformer to use for this model, specify it here. This will take precedence over the default transformer. If you are not doing this, you can remove this property.
 
 ### Methods
