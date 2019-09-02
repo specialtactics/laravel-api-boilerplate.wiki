@@ -23,6 +23,7 @@
 
 # Version 2/3
  * Authentication rework
+   * Consider the point raised here https://github.com/specialtactics/l5-api/issues/15 about where auth package dependencies should be defined
  * Add passport and/or https://auth0.com/docs/getting-started/overview
 
 # Further down the track
