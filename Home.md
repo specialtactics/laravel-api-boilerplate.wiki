@@ -14,7 +14,8 @@ This table shows you which versions of this boilerplate mirror which versions of
 | 5.6             | 0.x.x-dev           | 7.1                 | Unsupported    |
 | 5.7             | 0.x.x-dev           | 7.1                 | Unsupported    |
 | 5.8             | 0.1.x               | 7.1                 | Supported      |
-| 5.8             | 1.x.x               | 7.1                 | Supported      |
+| 5.8             | 1.0.x               | 7.1                 | Supported      |
+| 6.0             | 1.1.x               | 7.2                 | Supported      |
 
 ## Automated Testing
 
