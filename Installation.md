@@ -3,6 +3,8 @@ The simplest way to get started is to execute the following composer command:
 
 ```composer create-project --prefer-dist specialtactics/l5-api-boilerplate```
 
+Alternative, you can also use the "Use This Template" button on the main github page of this project, to create a clean repo (ie. not a fork) with this template.
+
 You can (and should) set this up in exactly the same way as laravel. The minimal installation steps for local development are outlined below, and you should consult the Laravel documentation for comprehensive Laravel configuration options.
 
 Note that this boilerplate does not support Lumen.
