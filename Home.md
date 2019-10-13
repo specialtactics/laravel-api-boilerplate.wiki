@@ -8,6 +8,7 @@ The "l5-api" package has base "restful" elements - such as controllers, models, 
 ### Versions
 
 This table shows you which versions of this boilerplate mirror which versions of Laravel.
+Note, that this compatibility matrix is mostly for the l5-api package, you should always use the latest tag of this repo when starting your project.
 
 | Laravel Version | Boilerplate Version | Minimum PHP Version | Support Status |
 |-----------------|---------------------|---------------------|----------------|
