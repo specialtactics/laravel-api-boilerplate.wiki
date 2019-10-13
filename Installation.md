@@ -9,7 +9,7 @@ You can (and should) set this up in exactly the same way as laravel. The minimal
 
 Note that this boilerplate does not support Lumen.
 
-Assuming composer is already installed, when setting up the project for the first time, please execute the following commands:
+Assuming composer is already installed, when setting up the project for the first time - if you did not use the "create-project" command, please execute the following commands:
 
 ```bash
 php artisan key:generate
