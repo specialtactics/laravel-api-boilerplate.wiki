@@ -1,5 +1,7 @@
 # Setting Up
-The simplest way to get started is `composer create-project specialtactics/laravel-api-boilerplate`
+The simplest way to get started is to execute the following composer command:
+
+```composer create-project specialtactics/laravel-api-boilerplate```
 
 You can (and should) set this up in exactly the same way as laravel. The minimal installation steps for local development are outlined below, and you should consult the Laravel documentation for comprehensive Laravel configuration options.
 
