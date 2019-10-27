@@ -17,10 +17,6 @@ php artisan jwt:secret
 php artisan ide-helper:generate
 ```
 
-Additionally, please carry out the following steps:
-
- * Remove the composer.lock from the .gitignore file
-
 ## Extra Configuration
 
 This boilerplate adds several additional configuration files you should be aware of;
