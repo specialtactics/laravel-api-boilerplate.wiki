@@ -1,7 +1,7 @@
 # Setting Up
 The simplest way to get started is to execute the following composer command:
 
-```composer create-project --prefer-dist specialtactics/l5-api-boilerplate```
+```composer create-project --prefer-dist specialtactics/laravel-api-boilerplate```
 
 Alternative, you can also click the **Use this template** button on the main github page of this project, to create a clean repo (ie. not a fork) with this template.
 
