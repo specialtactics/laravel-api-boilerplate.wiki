@@ -1,4 +1,4 @@
-# Version 1
+# Version 1 
  * Various improvements in the works
  * Refactoring to improve structure
  * Low hanging fruit
