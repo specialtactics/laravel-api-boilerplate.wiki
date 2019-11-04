@@ -6,14 +6,15 @@
  * Especially PUT implementation
  * Add extensive automated testing
 
-# Version 1.1
+# Version 1.2
  * Add user registration to boilerplate base code
  * Add PUT implementation to Child Restful Controller
+ * Begin adding support for distributed tracing
 
-# Version 1.2
+# Version 1.3
  * Add HMAC authentication
 
-# Version 1.3 / 2
+# Version 1.4 / 2
  * Tackle getAll stuff
    * Add filtering
    * Add sorting
