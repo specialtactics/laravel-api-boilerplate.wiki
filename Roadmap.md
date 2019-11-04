@@ -4,7 +4,10 @@
  * Low hanging fruit
  * More functionality
  * Especially PUT implementation
- * Add extensive automated testing
+ * Add extensive automated testing (in dependency package)
+
+# Version 1.1
+ * Support for Laravel 6 (alongside 5.8)
 
 # Version 1.2
  * Add user registration to boilerplate base code
