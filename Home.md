@@ -16,7 +16,7 @@ Note, that this compatibility matrix is mostly for the l5-api package, you shoul
 | 5.7             | 0.x.x-dev           | 7.1                 | Unsupported    |
 | 5.8             | 0.1.x               | 7.1                 | Unsupported    |
 | 5.8             | 1.0.x               | 7.1                 | Supported      |
-| 6.0             | 1.1.x               | 7.2                 | Supported      |
+| 6.x             | 1.1.x               | 7.2                 | Supported      |
 
 ## Automated Testing
 
