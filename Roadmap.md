@@ -1,4 +1,4 @@
-# Version 1 
+# Version 1 :heavy_check_mark:
  * Various improvements in the works
  * Refactoring to improve structure
  * Low hanging fruit
@@ -6,7 +6,7 @@
  * Especially PUT implementation
  * Add extensive automated testing (in dependency package)
 
-# Version 1.1
+# Version 1.1 :heavy_check_mark:
  * Support for Laravel 6 (alongside 5.8)
 
 # Version 1.2
