@@ -1,5 +1,5 @@
 # Boilerplate Structure
-This boilerplate is essentially a raw installation of Laravel 5, with various customisations.
+This boilerplate is essentially a raw installation of Laravel, with various customisations.
 
 In order to keep the changes to Laravel itself to a minimum, most heavy lifting is done by the supporting package [l5-api](https://github.com/specialtactics/l5-api). This allows for easier updating and forward compatibility, while minimising clutter in your root repository.
 
@@ -15,8 +15,9 @@ Note, that this compatibility matrix is mostly for the l5-api package, you shoul
 | 5.6             | 0.x.x-dev           | 7.1                 | Unsupported    |
 | 5.7             | 0.x.x-dev           | 7.1                 | Unsupported    |
 | 5.8             | 0.1.x               | 7.1                 | Unsupported    |
-| 5.8             | 1.0.x               | 7.1                 | Supported      |
+| 5.8             | 1.0.x               | 7.1                 | Unsupported    |
 | 6.x             | 1.1.x               | 7.2                 | Supported      |
+| 7.x             | 1.2.x (Coming)      | 7.2.5               | Supported      |
 
 ## Automated Testing
 
