@@ -9,15 +9,18 @@
 # Version 1.1 :heavy_check_mark:
  * Support for Laravel 6 (alongside 5.8)
 
-# Version 1.2
+# Version 2 :heavy_check_mark:
+ * Support for Laravel 7
+
+# Version n
  * Add user registration to boilerplate base code
  * Add PUT implementation to Child Restful Controller
  * Begin adding support for distributed tracing
 
-# Version 1.3
+# Version n+1
  * Add HMAC authentication
 
-# Version 1.4 / 2
+# Version n+2
  * Tackle getAll stuff
    * Add filtering
    * Add sorting
@@ -25,7 +28,7 @@
      * Suggestion is to make it a static on the controller
    * Add optional relation includes
 
-# Version 2/3
+# Version n+4
  * Authentication rework
    * Consider the point raised here https://github.com/specialtactics/l5-api/issues/15 about where auth package dependencies should be defined
  * Add passport and/or https://auth0.com/docs/getting-started/overview
