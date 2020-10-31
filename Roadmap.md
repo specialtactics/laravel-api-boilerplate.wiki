@@ -37,3 +37,19 @@
 * Rewrite of underlying dingo functionality to achieve compatibility with Laravel Router
 * Look at more permissions options, eg. https://github.com/spatie/laravel-permission
 * Look at automated docs generation (either blueprint and/or openapi)
+
+#  Todo from readme
+## Todo
+ - Add model factory to make:api-resource command and integrate it with stub for seeder
+ - Add pagination to child controller getAll() (requires a bit of a rewrite of how that works)
+ - Think of an easy way to deal with needing to hide relationships 
+ - Add command to make a new transformer
+ - Integrate this https://github.com/spatie/laravel-query-builder
+ - Add primitive transformers
+ - Add config & allow ID to be added to model resource
+ - Write more tests
+ - Allow for authentication using only JWT, with middleware (for high speed requests)
+ - Bulk delete
+ - Bulk put/post
+ - Abstract all string text into language files
+ - Logging of API requests using middleware
