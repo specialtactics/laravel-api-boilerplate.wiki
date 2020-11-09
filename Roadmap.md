@@ -12,7 +12,11 @@
 # Version 2 :heavy_check_mark:
  * Support for Laravel 7
 
+# Version 3
+ * Support for Laravel 8
+
 # Version n
+ * Get rid of Webpatser\Uuid\ package (use Ramsey for everything)
  * Add user registration to boilerplate base code
  * Add PUT implementation to Child Restful Controller
  * Begin adding support for distributed tracing
