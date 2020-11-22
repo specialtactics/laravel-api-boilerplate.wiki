@@ -12,25 +12,32 @@
 # Version 2 :heavy_check_mark:
  * Support for Laravel 7
 
-# Version 3
+# Version 3 :heavy_check_mark:
  * Support for Laravel 8
-
-# Version n
  * Get rid of Webpatser\Uuid\ package (use Ramsey for everything)
- * Add user registration to boilerplate base code
- * Add PUT implementation to Child Restful Controller
- * Begin adding support for distributed tracing
 
-# Version n+1
- * Add HMAC authentication
+# Version 3.1
+ * Redo factories in the new way, in the boilerplate
+ * Add generator template using the new system (introducted in laravel 7)
 
-# Version n+2
+# Version 3.2
  * Tackle getAll stuff
    * Add filtering
    * Add sorting
    * Make pagination more configurable (ie. specify perPage in the controller for a route)
      * Suggestion is to make it a static on the controller
    * Add optional relation includes
+ * Related: https://github.com/specialtactics/l5-api/pull/27
+
+# Version 3.3
+
+# Version n
+ * Add user registration to boilerplate base code
+ * Add PUT implementation to Child Restful Controller
+ * Begin adding support for distributed tracing
+
+# Version n+1
+ * Add HMAC authentication
 
 # Version n+4
  * Authentication rework
