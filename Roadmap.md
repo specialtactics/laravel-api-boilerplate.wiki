@@ -4,7 +4,7 @@
  * Get rid of Webpatser\Uuid\ package (use Ramsey for everything)
 
 # Roadmap
-# Version 3.1
+## Version 3.1
  * Redo factories in the new way, in the boilerplate
  * Add generator template using the new system (introducted in laravel 7)
 
