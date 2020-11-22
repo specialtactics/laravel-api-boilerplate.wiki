@@ -21,14 +21,14 @@
  * Support for PHP 8
  * Distributed tracing feature
 
-## Version n
+## Version 3.4
  * Add user registration to boilerplate base code
  * Add PUT implementation to Child Restful Controller
 
-## Version n+1
+## Version n
  * Add HMAC authentication
 
-## Version n+4
+## Version n+5
  * Authentication rework
    * Consider the point raised here https://github.com/specialtactics/l5-api/issues/15 about where auth package dependencies should be defined
  * Add passport and/or https://auth0.com/docs/getting-started/overview
@@ -38,7 +38,9 @@
 * Look at more permissions options, eg. https://github.com/spatie/laravel-permission
 * Look at automated docs generation (either blueprint and/or openapi)
 
-##  Todo from readme
+##  Todos from readme (put here in November 2020)
+There are definitely some duplicates below.
+
 ### Todo
  - Add model factory to make:api-resource command and integrate it with stub for seeder
  - Add pagination to child controller getAll() (requires a bit of a rewrite of how that works)
