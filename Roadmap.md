@@ -19,7 +19,7 @@
 
 ## Version 3.3
  * Support for PHP 8
- * Support for distributed tracing
+ * Distributed tracing feature
 
 ## Version n
  * Add user registration to boilerplate base code
