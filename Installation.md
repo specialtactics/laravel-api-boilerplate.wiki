@@ -15,6 +15,7 @@ Assuming composer is already installed, when setting up the project for the firs
 php artisan key:generate
 php artisan jwt:secret
 php artisan ide-helper:generate
+php artisan ide-helper:meta
 ```
 
 ## Extra Configuration
