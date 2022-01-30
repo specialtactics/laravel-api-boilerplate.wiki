@@ -12,7 +12,7 @@ Note, that this compatibility matrix is mostly for the l5-api package, you shoul
 
 | Laravel Version | Boilerplate Version | Minimum PHP Version | Support Status |
 |-----------------|---------------------|---------------------|----------------|
-| 9.x             | 4.x.x-dev           | 7.4                 | In testing     |
+| 9.x             | 4.x.x-dev           | 8.0                 | In testing     |
 | 8.x             | 3.x.x               | 7.3                 | Supported      |
 | 7.x             | 2.x.x               | 7.2.5               | Unsupported    |
 | 6.x             | 1.1.x               | 7.2                 | Unsupported    |
