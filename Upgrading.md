@@ -1,4 +1,17 @@
-# From Version 0 to Version 1
+We try and keep breaking changes to a minimum. With any upgrade, you should consult the Laravel upgrade guide for the Laravel upgrade version you are upgrading as well. If there are changes to Laravel conventions, we generally support them in our matching new versions, and if possible also back-port functionality from previous versions to make the upgrade process easier.
+
+Below are possible and definite breaking changes.
+
+----
+
+# Version 5
+## Upstream changes
+
+ * Upstream (dingo-api) swapped to https://github.com/PHP-Open-Source-Saver/fractal from the original thephpleague/fractal package, due to that no longer being actively maintained. If you are directly using the Fractal package, you will just need to update the namespaces, which is a fairly quick task, just consult the new package github readme.
+
+
+
+# Version 1
 ## Additions
 
  * Improvements to the **make:api-resource** command - in particular, with regards to example routes.
