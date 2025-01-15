@@ -9,9 +9,6 @@ Below are possible and definite breaking changes.
 
  * Upstream (dingo-api) swapped to https://github.com/PHP-Open-Source-Saver/fractal from the original thephpleague/fractal package, due to that no longer being actively maintained. If you are directly using the Fractal package, you will just need to update the namespaces, which is a fairly quick task, just consult the new package github readme.
 
- * In 5.3, the `transform()` function of `RestfulTransformer` added types to allow downstream consumers to type their transformers. Note that there is no restriction of types from what was previously allowed.
-
-
 
 # Version 1
 ## Additions
