@@ -3,6 +3,10 @@ We try and keep breaking changes to a minimum. With any upgrade, you should cons
 Below are possible and definite breaking changes.
 
 ----
+# Version 6
+
+ * Removed the deprecated `$localWith` attribute of the model. Use `$itemWith` and `$collectionWith` instead.
+ * Introduced strong typing throughout, you will likely need to add types to your models for relevant attributes.
 
 # Version 5
 ## Upstream changes
