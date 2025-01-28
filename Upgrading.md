@@ -6,7 +6,7 @@ Below are possible and definite breaking changes.
 # Version 6
 
  * Removed the deprecated `$localWith` attribute of the model. Use `$itemWith` and `$collectionWith` instead.
- * Introduced strong typing throughout, you will likely need to add types to your models for relevant attributes.
+ * Introduced strong typing inside of RestfulModel, you will likely need to add types to your models for relevant attributes. Mostly it was return types on some boilerplate functions (validation may be the most used one), as well as some attributes.
 
 # Version 5
 ## Upstream changes
