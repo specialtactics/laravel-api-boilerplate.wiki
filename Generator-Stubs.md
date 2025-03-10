@@ -16,6 +16,7 @@ This has been re-written to extend the BaseController (or BaseChildController) i
 * **$model** - Every controller will generally be associated with one model, and this should always be defined in the controller as per generated example.
 * **$parentModel** - If you are using the child restful controller, then this defines the parent model of the main model associated with this controller. If you are not using the child restful controller, then this should be removed or left as null.
 * **$transformer** - If the controller wishes to impose a transformer that is different from the base transformer, and model transformer, this can be done by defining it here. Most controllers should not need this, and it can be removed if not used.
+* **$paginationType** - By default, Laravel uses the LengthAware paginator. However this causes all rows of a given table to be counted, to have the total records and total pages. Sometimes it may be better to avoid doing this, for example if you have a very large table and a database system which cannot count rows efficiently. In this case, you can set this setting to the enum `PaginationType::SIMPLE`.
 
 If you wish to override any of the restful route functions, then you can do so in your controller or in the base controller in your App\Http\Controllers namespace. Have a look at the restful controller implementations to get started.
 
@@ -31,6 +32,7 @@ Here are properties which are used by the API boilerplate;
 * **$itemWith** - Acts like a $with for eager loading, however only in circumstances where this model is retrieved through the API controllers. It will not act like a $with when this model is used elsewhere internally within the codebase (for example, in services). This is very useful if you don't want the performance issues of eager loading throughout the internals of your application, but do want certain relations always loaded when your API consumers are requesting this resource.
 * **$collectionWith** - Like itemWith, but only for getAll (GET /) requests. Useful if you want to load less relations on a get all collection endpoint, for performance reasons. By default this is null, which causes **$itemWith** to be used for getAll(). 
 * **$transformer** - If you wish to define a custom transformer to use for this model, specify it here. This will take precedence over the default transformer. If you are not doing this, you can remove this property.
+
 
 ### Methods
 Here are methods which are used by the API boilerplate. Note that the stub for model does not include all of them, because generally some are infrequently necessary - but you can add them as required.
